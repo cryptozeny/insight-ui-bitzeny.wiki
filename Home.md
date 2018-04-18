@@ -6,6 +6,12 @@ http://207.148.106.217:3000/
 마기카와(비트제니)  
 http://108.160.130.238:3000/
 
+# 헤더변경
+
+> ./insight-ui-bitzeny/public/views/includes/header.html  
+
+`<a class="insight navbar-brand" href=".">insight</a>`  
+
 # ZNY >> ANZU
 
 폴더이동  
